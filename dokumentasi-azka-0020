@@ -1,0 +1,20 @@
+# Dokumentasi Konfigurasi Asterisk VoIP
+
+## 1. Instalasi
+Menjalankan perintah:
+sudo apt install asterisk
+
+## 2. Konfigurasi Extension
+Nama: Azka
+NIM: 607052430020
+Extension: 0020
+
+## 3. Konfigurasi File
+(paste pjsip.conf dan extensions.conf)
+
+## 4. Pengujian Zoiper
+- Registrasi berhasil
+- Panggilan berhasil
+
+(Sertakan screenshot di sini)
+
